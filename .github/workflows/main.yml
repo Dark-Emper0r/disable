@@ -1,0 +1,13 @@
+name: disable
+
+on:
+  push:
+    branches: [ master ]
+
+jobs:
+  disable:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: driger
+        run: echo "disable workflow"
